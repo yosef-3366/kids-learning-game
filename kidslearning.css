@@ -1,0 +1,24 @@
+.jumbotron{
+    background-image: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b") ;
+}
+.text{
+    color: white;
+    text-shadow: 10px 10px 10px rgb(0, 0, 0);
+}
+.photo{
+    height: 200px;
+    width: 300px;
+}
+body{
+    background-image: url("kids learning.webp");
+    background-size: cover;
+}
+.overlay{
+    background-color: rgba(255, 255, 255, 0.7);
+}
+.color2{
+    background-color: black;
+}
+.text2{
+    color: white;
+}
